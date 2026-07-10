@@ -1,6 +1,6 @@
-🏡 Airbnb Tableau Dashboard
+#  Airbnb Tableau Dashboard
 
-Project Overview
+## Project Overview
 
 This project analyzes Seattle Airbnb listings using Tableau to uncover pricing trends, location-based insights, and revenue patterns.
 
@@ -13,23 +13,23 @@ The dashboard helps understand:
 * High-value zip codes
   <img width="1280" height="832" alt="Airbnb Dashboard" src="https://github.com/user-attachments/assets/45ee5d90-df4b-4f3e-adf9-d7264ce63661" />
 
-  Key Insights
+## Key Insights
 
-Average Price
+## Average Price
 
-Average price increases with bedroom count.
+ - Average price increases with bedroom count.
 
-Market Supply
+## Market Supply
 
-One-bedroom listings dominate the Airbnb market.
+ - One-bedroom listings dominate the Airbnb market.
 
-Revenue
+## Revenue
 
-Revenue peaks during the tourist season.
+  - Revenue peaks during the tourist season.
 
-Location
+## Location
 
-Premium zip codes command significantly higher prices.
+  - Premium zip codes command significantly higher prices.
 
 ⸻
 
@@ -49,10 +49,23 @@ Files Included
 
 ⸻
 
-Skills Demonstrated
+## Business Recommendations
 
-* Data Visualization
-* Dashboard Design
-* Business Analytics
-* Geographic Analysis
-* Trend Analysis
+• Premium 5–6 bedroom properties can be priced higher due to limited supply.
+
+• Hosts in high-performing zip codes can optimize pricing during peak seasons.
+
+• One-bedroom listings dominate the market, indicating strong demand among solo travelers and couples.
+
+• Seasonal pricing strategies can maximize revenue during high-demand months.
+
+⸻
+##  Skills Demonstrated
+
+- Data Cleaning
+- Data Visualization
+- Dashboard Design
+- KPI Analysis
+- Geographic Analysis
+- Trend Analysis
+- Business Storytelling
