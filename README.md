@@ -31,23 +31,20 @@ The dashboard helps understand:
 
   - Premium zip codes command significantly higher prices.
 
-⸻
 
-Tools Used
+## Tools Used
 
 * Tableau
 * Microsoft Excel
 * Data Cleaning
 * Dashboard Design
+  
 
-⸻
-
-Files Included
+## Files Included
 
 * Tableau Workbook
 * Dashboard Screenshot
 
-⸻
 
 ## Business Recommendations
 
@@ -59,7 +56,7 @@ Files Included
 
 • Seasonal pricing strategies can maximize revenue during high-demand months.
 
-⸻
+
 ##  Skills Demonstrated
 
 - Data Cleaning
